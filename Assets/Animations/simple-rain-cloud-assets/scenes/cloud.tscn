@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cacrjyqhgsyo8"]
+
+[ext_resource type="Script" uid="uid://c37radr3puswr" path="res://simple-rain-cloud-assets/scripts/cloud.gd" id="1_3ba75"]
+[ext_resource type="Texture2D" uid="uid://0jswhq4cn8lm" path="res://simple-rain-cloud-assets/png/Cloud_Happy.png" id="2_akxr1"]
+[ext_resource type="PackedScene" uid="uid://08upvd3m66yy" path="res://simple-rain-cloud-assets/scenes/raindrop.tscn" id="2_hq25q"]
+
+[node name="Cloud" type="Node2D" unique_id=205583341]
+script = ExtResource("1_3ba75")
+rain_drop_scene = ExtResource("2_hq25q")
+
+[node name="CloudHappy" type="Sprite2D" parent="." unique_id=968538099]
+position = Vector2(216, -110)
+rotation = 0.05387267
+texture = ExtResource("2_akxr1")
+
+[node name="RainFallTimer" type="Timer" parent="." unique_id=1139695886]
+process_callback = 0
+wait_time = 0.1
+autostart = true

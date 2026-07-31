@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bvu2eyhq7vui2"]
+
+[ext_resource type="PackedScene" uid="uid://cacrjyqhgsyo8" path="res://simple-rain-cloud-assets/scenes/cloud.tscn" id="1_erlsr"]
+
+[node name="Example" type="Node2D" unique_id=720148263]
+
+[node name="Cloud" parent="." unique_id=205583341 instance=ExtResource("1_erlsr")]
+position = Vector2(376, 308)
+scale = Vector2(0.4, 0.4)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1852388855]
+position = Vector2(580, 321)

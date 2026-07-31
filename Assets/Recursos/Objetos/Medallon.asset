@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df4f43f2c636873458e5a4f1b4265379, type: 3}
+  m_Name: Medallon
+  m_EditorClassIdentifier: Assembly-CSharp::OBJETOS
+  nombreObjeto: Medallita
+  sprite1: {fileID: 1044244252836884617, guid: d1927db7966b5d84ca2c5a2d93880b0e, type: 3}
+  "descripci\xF3n": Este objeto es la botella de la pared derecha
+  sprite2: {fileID: 0}
+  destructible: 0
+  destructor: {fileID: 0}
+  objetoDestruido: {fileID: 0}
+  mezclable: 0
+  objeto2: {fileID: 11400000, guid: f9125ea21ccf3f24a855bc8066504530, type: 2}
+  resultado: {fileID: 11400000, guid: f9125ea21ccf3f24a855bc8066504530, type: 2}
+  esLeible: 1
+  abrePanel: 0
+  texto: aaaaaa

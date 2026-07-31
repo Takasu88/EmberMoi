@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://08upvd3m66yy"]
+
+[ext_resource type="Texture2D" uid="uid://7e0irpwvhuim" path="res://simple-rain-cloud-assets/png/Rain_Drop0.png" id="1_3mc7w"]
+[ext_resource type="Script" uid="uid://dm2fk882hxyxd" path="res://simple-rain-cloud-assets/scripts/raindrop.gd" id="1_46epq"]
+
+[node name="Raindrop" type="Node2D" unique_id=1006445903]
+script = ExtResource("1_46epq")
+
+[node name="RainDrop" type="Sprite2D" parent="." unique_id=776562639]
+position = Vector2(6, 40)
+texture = ExtResource("1_3mc7w")
+
+[node name="RainDropTimer" type="Timer" parent="." unique_id=1712614999]
+wait_time = 0.4
+autostart = true

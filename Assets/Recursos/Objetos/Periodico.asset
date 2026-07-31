@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df4f43f2c636873458e5a4f1b4265379, type: 3}
+  m_Name: Periodico
+  m_EditorClassIdentifier: Assembly-CSharp::OBJETOS
+  nombreObjeto: Periodico
+  sprite1: {fileID: -2778957631103483827, guid: 61ee599afa049eb478ed4f7c9a6e264a, type: 3}
+  "descripci\xF3n": Caja de cerillos
+  sprite2: {fileID: 0}
+  destructible: 0
+  destructor: {fileID: 0}
+  objetoDestruido: {fileID: 0}
+  mezclable: 0
+  objeto2: {fileID: 11400000, guid: 1c9a26f7e6300a24c82b68c6d307c083, type: 2}
+  resultado: {fileID: 0}
+  esLeible: 1
+  abrePanel: 1
+  texto: "Fragmento recuperado del peri\xF3dico.\nDocumento incorporado posteriormente
+    al expediente N\xB0???\nGran parte del texto resulta ilegible por el deterioro.        
+    \n1_ de octubre de 1___\n\n[Extracto 0: Sentencia]\n\"Tras siete jornadas de
+    deliberaci\xF3n, el Tribunal Provincial dict\xF3 sentencia contra ... acusado
+    de causar la muerte de su \xFAnica hija durante un violento episodio ocurrido
+    meses atr\xE1s en una vivienda situada a las afueras del pueblo. El acusado sostuvo
+    hasta el final que no recordaba con claridad asegur\xF3 que ... no era la misma\xBB
+    cuando cruz\xF3 su puerta.\"\n\n\"Los vecinos describieron a...\n... como un
+    hombre reservado que, desde la desaparici\xF3n de su esposa, viv\xEDa... \n...Durante
+    el juicio se escucharon testimonios contradictorios. Ninguna de esas declaraciones
+    pudo ser confirmada por las autoridades.\"\n\n[Extracto 1: Evidencia documental]\n\"Los
+    investigadores recuperaron numerosos objetos de la vivienda. La mayor\xEDa carec\xEDa
+    de valor para la investigaci\xF3n y fue archivada sin mayor importancia. Sin
+    embargo, una vieja nota llam\xF3 la atenci\xF3n del tribunal. En uno de sus m\xE1rgenes
+    aparec\xEDa \xFAnicamente la inscripci\xF3n \xABI\xBB, escrita con una tinta
+    distinta al resto del documento. Ning\xFAn perito consigui\xF3 explicar su significado.\"\n\n[Extracto
+    2: Inspecci\xF3n complementaria]\n\"Con el paso de las semanas continu\xF3 la
+    inspecci\xF3n de la propiedad. Una antigua rejilla del s\xF3tano, ignorada durante
+    las primeras b\xFAsquedas, pas\xF3 a formar parte del expediente tras una nueva
+    revisi\xF3n ordenada por el juez.\"\n\n[Extracto 3: Revisi\xF3n de pruebas]\n\"Meses
+    despu\xE9s, los agentes regresaron nuevamente a la vivienda para examinar un
+    viejo espejo mencionado por uno de los testigos. El informe no detalla qu\xE9
+    motiv\xF3 aquella inspecci\xF3n, aunque el objeto fue incorporado a las pruebas
+    oficiales del proceso.\"\n\n[Extracto 4: Cierre de la investigaci\xF3n]\n\"La
+    investigaci\xF3n concluy\xF3 con una \xFAltima b\xFAsqueda entre las pertenencias
+    abandonadas de la casa. Entre objetos deteriorados por el tiempo apareci\xF3
+    una evidencia que termin\xF3 por cerrar el caso y permiti\xF3 al jurado emitir
+    su veredicto.\"\n\n\"Antes de levantar la sesi\xF3n, el juez dej\xF3 escrita
+    una observaci\xF3n que no figuraba en el acta oficial del proceso:\n\xABLa verdad
+    rara vez aparece de una sola vez; siempre se revela siguiendo el mismo orden
+    en que fue olvidada.\xBB\"    "
