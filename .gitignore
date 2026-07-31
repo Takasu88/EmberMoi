@@ -11,3 +11,6 @@ UserSettings/
 
 *.csproj
 *.sln
+.plastic/
+.vscode/
+.vs/
